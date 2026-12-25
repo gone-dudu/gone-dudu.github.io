@@ -56,7 +56,7 @@
   <section>
     <h2>한 줄 요약</h2>
     <p>이 게임은 <strong>계정도, 로그인도 없습니다.</strong> 게임 기록은 기기 안에만 저장됩니다. 개발자는 사용자의 게임 기록을 받지 않습니다.</p>
-    <p>보상형 광고(Google AdMob)가 들어 있으며, 광고를 보여 주기 위해 Google 이 기기 정보를 처리합니다.</p>
+    <p>보상형 광고(Google AdMob)가 들어 있으며, 광고를 보여 주기 위해 Google 이 기기 정보를 처리합니다. 인앱 결제는 Google Play 결제로만 이루어집니다.</p>
   </section>
 
   <section>
@@ -70,14 +70,19 @@
       <p>사용자가 광고 보기를 누르면 보상형 광고를 불러옵니다. 이때 Google AdMob SDK 가 광고 식별자(Android 광고 ID), 기기 모델·운영체제 버전, IP 주소, 광고 노출·클릭 기록 같은 정보를 처리할 수 있습니다. 이 정보는 Google 이 광고 제공, 부정 클릭 방지, 측정에 씁니다.</p>
       <p class="note">자세한 내용: <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트의 데이터 사용 방식</a>. 광고 ID 는 기기 설정에서 재설정하거나 삭제할 수 있습니다.</p>
     </div>
+    <div class="item">
+      <p class="label">결제 — Google Play</p>
+      <p>상점의 상품은 Google Play 결제로 삽니다. 결제 정보(카드 번호 등)는 Google 이 처리하며, 개발자는 받지 않습니다. 개발자는 어떤 상품을 샀는지(구매 확인)만 Google Play 에서 확인해 상품을 지급하고 복원합니다.</p>
+    </div>
   </section>
 
   <section>
     <h2>권한</h2>
     <ul>
-      <li><code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> — 광고를 불러오는 데만 씁니다</li>
+      <li><code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> — 광고를 불러오고 결제를 확인하는 데만 씁니다</li>
       <li><code>VIBRATE</code> — 진동(설정에서 끌 수 있음)</li>
       <li><code>com.google.android.gms.permission.AD_ID</code> — 광고 SDK 가 광고 ID 를 읽는 권한</li>
+      <li><code>com.android.vending.BILLING</code> — Google Play 결제</li>
     </ul>
     <p><strong>요청하지 않는 권한</strong> — 카메라, 위치, 연락처, 저장소 전체, 마이크.</p>
   </section>
