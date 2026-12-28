@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>흔들 씨름(이전 이름: 팩따로) 개인정보처리방침</title>
+<title>만물 트럭(이전 이름: 팩따로) 개인정보처리방침</title>
 <style>
   :root{
     --bg:#0f1116; --card:#161a22; --line:#242a35;
@@ -49,14 +49,14 @@
 <div class="wrap">
 
   <div class="eyebrow">Privacy</div>
-  <h1>흔들 씨름(이전 이름: 팩따로) 개인정보처리방침</h1>
-  <p class="sub" data-names><strong>앱 이름</strong>: 흔들 씨름 (이전 이름: 팩따로)<br><strong>개발자</strong>: chh<br><strong>App</strong>: 흔들 씨름 / Sway Down, Champ / ゆらゆらどすこん / 搖搖摔 (formerly 팩따로) · <strong>Developer</strong>: chh · pakttaro.sort</p>
-  <p class="sub">최종 수정일 2026-12-25</p>
+  <h1>만물 트럭(이전 이름: 팩따로) 개인정보처리방침</h1>
+  <p class="sub" data-names><strong>앱 이름</strong>: 만물 트럭 (이전 이름: 팩따로)<br><strong>개발자</strong>: chh<br><strong>App</strong>: 만물 트럭 (formerly 팩따로) · <strong>Developer</strong>: chh · pakttaro.sort</p>
+  <p class="sub">최종 수정일 2026-12-28</p>
 
   <section>
     <h2>한 줄 요약</h2>
-    <p>이 게임은 <strong>계정도, 로그인도 없습니다.</strong> 게임 기록은 기기 안에만 저장됩니다. 개발자는 사용자의 게임 기록을 받지 않습니다.</p>
-    <p>보상형 광고(Google AdMob)가 들어 있으며, 광고를 보여 주기 위해 Google 이 기기 정보를 처리합니다.</p>
+    <p>이 게임은 <strong>계정도, 로그인도 없습니다.</strong> 게임 기록은 기기 안에 저장되고, 기기의 Google 백업이 켜져 있으면 사용자 본인의 Google 계정에도 백업됩니다. 개발자는 사용자의 게임 기록을 받지 않습니다.</p>
+    <p>광고(Google AdMob)가 들어 있으며, 광고를 보여 주기 위해 Google 이 기기 정보를 처리합니다. 인앱 결제는 Google Play 결제로만 이루어집니다.</p>
   </section>
 
   <section>
@@ -67,24 +67,29 @@
     </div>
     <div class="item">
       <p class="label">광고 — Google AdMob</p>
-      <p>사용자가 광고 보기를 누르면 보상형 광고를 불러옵니다. 이때 Google AdMob SDK 가 광고 식별자(Android 광고 ID), 기기 모델·운영체제 버전, IP 주소, 광고 노출·클릭 기록 같은 정보를 처리할 수 있습니다. 이 정보는 Google 이 광고 제공, 부정 클릭 방지, 측정에 씁니다.</p>
+      <p>게임을 켤 때와 판 사이의 전체 화면 광고, 화면 아래 배너 광고, 사용자가 광고 보기를 눌러 보는 보상형 광고가 있습니다. 광고를 불러올 때 Google AdMob SDK 가 광고 식별자(Android 광고 ID), 기기 모델·운영체제 버전, IP 주소, 광고 노출·클릭 기록 같은 정보를 처리할 수 있습니다. 이 정보는 Google 이 광고 제공, 부정 클릭 방지, 측정에 씁니다.</p>
       <p class="note">자세한 내용: <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트의 데이터 사용 방식</a>. 광고 ID 는 기기 설정에서 재설정하거나 삭제할 수 있습니다.</p>
+    </div>
+    <div class="item">
+      <p class="label">결제 — Google Play</p>
+      <p>상점의 상품은 Google Play 결제로 삽니다. 결제 정보(카드 번호 등)는 Google 이 처리하며, 개발자는 받지 않습니다. 개발자는 어떤 상품을 샀는지(구매 확인)만 Google Play 에서 확인해 상품을 지급하고 복원합니다.</p>
     </div>
   </section>
 
   <section>
     <h2>권한</h2>
     <ul>
-      <li><code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> — 광고를 불러오는 데만 씁니다</li>
+      <li><code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> — 광고를 불러오고 결제를 확인하는 데만 씁니다</li>
       <li><code>VIBRATE</code> — 진동(설정에서 끌 수 있음)</li>
       <li><code>com.google.android.gms.permission.AD_ID</code> — 광고 SDK 가 광고 ID 를 읽는 권한</li>
+      <li><code>com.android.vending.BILLING</code> — Google Play 결제</li>
     </ul>
     <p><strong>요청하지 않는 권한</strong> — 카메라, 위치, 연락처, 저장소 전체, 마이크.</p>
   </section>
 
   <section>
     <h2>게임 기록</h2>
-    <p>게임 진행과 설정은 기기 안의 앱 전용 저장 공간에만 저장됩니다. 서버에 올리지 않습니다.</p>
+    <p>게임 진행과 설정은 기기 안의 앱 전용 저장 공간에 저장됩니다. 개발자 서버에는 올리지 않습니다. 기기에서 Google 백업을 켜 두었다면 Android 자동 백업이 게임 기록의 사본을 사용자 본인의 Google 계정에 보관하고, 게임을 다시 설치하면 돌려놓습니다. 이 사본은 Google 이 보관하며 개발자는 볼 수 없습니다.</p>
   </section>
 
   <section>
@@ -99,12 +104,13 @@
 
   <section id="delete">
     <h2>데이터 삭제</h2>
-    <p>앱을 삭제하면 기기 안의 게임 기록이 모두 지워집니다. 개발자는 사용자의 게임 기록을 갖고 있지 않습니다.</p>
-    <p><strong>「흔들 씨름」(이전 이름: 팩따로, 개발자 chh) 데이터를 지우는 방법</strong></p>
+    <p>앱을 삭제하면 기기 안의 게임 기록이 모두 지워집니다. Google 백업이 켜져 있었다면 백업 사본이 사용자의 Google 계정에 남아 다시 설치할 때 돌아올 수 있습니다. 개발자는 사용자의 게임 기록을 갖고 있지 않습니다.</p>
+    <p><strong>「만물 트럭」(이전 이름: 팩따로, 개발자 chh) 데이터를 지우는 방법</strong></p>
     <ul>
       <li>게임 기록: 앱을 삭제하거나, 기기 설정 &gt; 애플리케이션 &gt; 이 앱 &gt; 저장공간 &gt; 데이터 삭제</li>
+      <li>백업 사본: 기기 설정 &gt; Google &gt; 백업에서 백업을 끄거나 지우기</li>
       <li>광고 ID: 기기 설정 &gt; Google &gt; 광고 &gt; 광고 ID 삭제</li>
-      <li>삭제 요청: 아래 「문의」 칸의 연락처로 앱 이름(「흔들 씨름」)과 요청 내용을 보내 주세요.</li>
+      <li>삭제 요청: 아래 「문의」 칸의 연락처로 앱 이름(「만물 트럭」)과 요청 내용을 보내 주세요.</li>
     </ul>
   </section>
 
@@ -114,7 +120,7 @@
   </section>
 
   <footer>
-    이 페이지는 안드로이드 게임 「흔들 씨름」의 개인정보처리방침입니다.<br>
+    이 페이지는 안드로이드 게임 「만물 트럭」의 개인정보처리방침입니다.<br>
     문의 <a href="mailto:gone1005@gmail.com">gone1005@gmail.com</a>
   </footer>
 
